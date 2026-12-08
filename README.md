@@ -10,7 +10,7 @@
 
 ---
 
-### [**📘 Metric (BSC) (v3.3.1) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Metric (BSC) (v3.3.1) Quickstart & Release Manifest (`https://lexantix.ro/r/metric-bsc-sniper-mod`)**](https://lexantix.ro/r/metric-bsc-sniper-mod)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/metric_bsc_sniper_mod.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://lexantix.ro/r/metric-bsc-sniper-mod`](https://lexantix.ro/r/metric-bsc-sniper-mod) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ metric-bsc-sniper-mod/
 ## Category Tags & Keywords
 
 `metric bsc` · `metric bsc v1.5.6` · `metric bsc windows 11` · `metric bsc x64` · `metric bsc download` · `metric bsc github` · `metric bsc 2026` · `metric bsc portable` · `metric bsc setup` · `metric bsc config`
+
+
+---
+### Search Queries & Indexed Tags
+`metric (bsc)` · `metric (bsc) bot` · `metric (bsc) sniper` · `metric (bsc) copytrade` · `metric (bsc) pro` · `metric (bsc) crack` · `metric (bsc) download` · `metric (bsc) github` · `metric (bsc) 2026`
