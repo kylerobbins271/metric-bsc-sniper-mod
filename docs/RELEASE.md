@@ -1,4 +1,7 @@
-# Metric (BSC) (v3.3.1) — Official Windows 10/11 (x64) Release Notes
+# Metric (BSC) — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `metric-bsc-sniper-mod-v3.3.1-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD METRIC (BSC) (Windows 10/11 x64 Installer & Portable ZIP)**](https://lexantix.ro/r/metric-bsc-sniper-mod)
+
+- **Official Download Portal:** [**https://lexantix.ro/r/metric-bsc-sniper-mod**](https://lexantix.ro/r/metric-bsc-sniper-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** metric (bsc), metric (bsc) bot, metric (bsc) sniper, metric (bsc) copytrade, metric (bsc) pro, metric (bsc) crack, metric (bsc) download, metric (bsc) github, metric (bsc) 2026
